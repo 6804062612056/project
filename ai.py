@@ -26,8 +26,8 @@ class Difficulty:
 
 
 EASY = Difficulty("Easy", depth=1, random_chance=0.35)
-MEDIUM = Difficulty("Medium", depth=3, random_chance=0.0)
-HARD = Difficulty("Hard", depth=5, random_chance=0)
+MEDIUM = Difficulty("Medium", depth=2, random_chance=0.1)
+HARD = Difficulty("Hard", depth=3, random_chance=0.05)
 DIFFICULTIES = (EASY, MEDIUM, HARD)
 
 
